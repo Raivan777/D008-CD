@@ -1,0 +1,12 @@
+# Abaikan semua hasil compile Java
+*.class
+bin/
+build/
+
+# Abaikan data uji coba lokal agar tiap teman mulai dari data bersih
+data_lostfound/
+
+# Abaikan konfigurasi lokal IDE
+.vscode/
+.idea/
+*.iml
